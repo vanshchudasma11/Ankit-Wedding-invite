@@ -28,7 +28,9 @@ export const EventSection: React.FC = () => {
             <footer className="event__venue">
               <p className="event__venue-label">VENUE</p>
               <p className="event__venue-name">{ceremony.venueName}</p>
-              <p className="event__street">{ceremony.venueAddress}</p>
+              {ceremony.venueAddress && ceremony.venueAddress !== ceremony.venueName && (
+                <p className="event__street">{ceremony.venueAddress}</p>
+              )}
               {ceremony.mapUrl && (
                 <a
                   className="map-link"

@@ -88,22 +88,21 @@ export const weddingData: WeddingConfig = {
       displayDate: "20 JANUARY 2027",
       time: "Wednesday",
       venueName: "At Our Residence",
-      venueAddress: "Ahmedabad",
+      venueAddress: "",
       quote: "Beginning our sacred celebrations with the divine blessings of Lord Ganesha...❣",
       image: "/assets/ceremonies/ganesh_sthapna.jfif"
     },
     {
-      id: "mandap-ropan",
-      name: "Mandap Ropan",
-      badge: "💖 Mandap Ropan 💖",
+      id: "mandap",
+      name: "Mandap",
+      badge: "💖 Mandap 💖",
       date: "22 Jan 2027",
       displayDate: "22 JANUARY 2027",
       time: "Friday",
-      venueName: "\"KABIR FARM\"",
-      venueAddress: KABIR_FARM_ADDRESS,
+      venueName: "At Our Residence",
+      venueAddress: "",
       quote: "A little tradition, a lot of love...❣",
-      image: "/assets/ceremonies/mandap_ropan.png",
-      mapUrl: KABIR_FARM_MAP_LINK
+      image: "/assets/ceremonies/mandap_ropan.png"
     },
     {
       id: "sangeet-sandhya",
@@ -133,7 +132,7 @@ export const weddingData: WeddingConfig = {
     },
     {
       id: "tika-ceremony-dinner",
-      name: "Tika Ceremony & Dinner Reception",
+      name: "Tika Ceremony and Dinner / Reception",
       badge: "🍽 Tika Ceremony & Dinner Reception 🍽",
       date: "26 Jan 2027",
       displayDate: "26 JANUARY 2027",
@@ -152,9 +151,9 @@ export const weddingData: WeddingConfig = {
       displayDate: "27 JANUARY 2027",
       time: "Wednesday",
       venueName: "At Our Residence",
-      venueAddress: "Ahmedabad",
+      venueAddress: "",
       quote: "Welcoming the bride with love and blessings...❣",
-      image: "/assets/ceremonies/couple.jpeg"
+      image: "/assets/ceremonies/vadhu_aagaman.jpg"
     }
   ]
 };
