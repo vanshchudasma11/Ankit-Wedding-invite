@@ -21,8 +21,9 @@ export interface BaraatInfo {
   route: string;
   time: string;
   date: string;
+  weekday?: string;
   needsConfirmation: boolean;
-  confirmationNote: string;
+  confirmationNote?: string;
   quote: string;
 }
 
@@ -100,9 +101,10 @@ export const weddingData: WeddingConfig = {
     hindiTitle: "शुभ बारात प्रस्थान",
     route: "The Baraat will depart from Somnath Mandir to Kabir Farm",
     time: "9:00 AM",
-    date: "26 January 2026",
-    needsConfirmation: true,
-    confirmationNote: "Note: Date printed as 26 January 2026 in Kankotri (Awaiting confirmation: Likely 26 January 2027 to align with wedding festivities)",
+    date: "26 January 2027",
+    weekday: "Tuesday",
+    needsConfirmation: false,
+    confirmationNote: "",
     quote: "The grand royal procession of celebration, band, baaja & joyous arrival... 🎺✨"
   },
   couplePhoto: "/assets/ceremonies/couple.jpeg",

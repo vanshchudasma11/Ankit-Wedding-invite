@@ -115,7 +115,7 @@ export const CelebrationSection: React.FC = () => {
                 marginTop: '0.3rem',
               }}
             >
-              Date: <span style={{ fontWeight: 700, color: 'var(--maroon)' }}>{baraat.date}</span>
+              Date: <span style={{ fontWeight: 700, color: 'var(--maroon)' }}>{baraat.date} {baraat.weekday ? `(${baraat.weekday})` : ''}</span>
             </p>
           </div>
 
