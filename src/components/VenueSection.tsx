@@ -5,21 +5,6 @@ export const VenueSection: React.FC = () => {
   return (
     <section className="section" id="venue-section">
       <h2 className="section__title reveal-item is-visible">Wedding Venue</h2>
-      <p
-        className="reveal-item is-visible"
-        style={{
-          textAlign: 'center',
-          fontFamily: 'var(--font-heading)',
-          letterSpacing: '2px',
-          color: 'var(--gold-deep)',
-          fontSize: 'clamp(0.85rem, 2vw, 1rem)',
-          marginTop: '-1.5rem',
-          marginBottom: '2.5rem',
-          textTransform: 'uppercase',
-        }}
-      >
-        शुभ विवाह स्थल
-      </p>
 
       <div className="venue-section">
         <div className="venue-card reveal-item is-visible">
@@ -64,4 +49,3 @@ export const VenueSection: React.FC = () => {
     </section>
   );
 };
-

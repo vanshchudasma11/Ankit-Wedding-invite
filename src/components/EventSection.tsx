@@ -4,60 +4,15 @@ import { weddingData, Ceremony } from '../config/weddingData';
 export const EventSection: React.FC = () => {
   return (
     <section className="section events" id="events-section">
-      <h2 className="section__title reveal-item is-visible">Auspicious Programmes</h2>
-      <p
-        className="reveal-item is-visible"
-        style={{
-          textAlign: 'center',
-          fontFamily: 'var(--font-heading)',
-          letterSpacing: '2px',
-          color: 'var(--gold-deep)',
-          fontSize: 'clamp(0.85rem, 2vw, 1rem)',
-          marginTop: '-1.5rem',
-          marginBottom: '2.5rem',
-          textTransform: 'uppercase',
-        }}
-      >
-        वैवाहिक शुभ प्रसंग
-      </p>
+      <h2 className="section__title reveal-item is-visible">Wedding Events</h2>
 
       <div className="events__list">
         {weddingData.ceremonies.map((ceremony: Ceremony) => (
           <article className="event reveal-item is-visible" key={ceremony.id} id={ceremony.id}>
             <header>
-              {ceremony.hindiName && (
-                <p
-                  lang="hi"
-                  style={{
-                    fontFamily: 'var(--font-body)',
-                    fontSize: '1.25rem',
-                    color: 'var(--gold-deep)',
-                    fontWeight: 600,
-                    marginBottom: '0.2rem',
-                  }}
-                >
-                  {ceremony.hindiName}
-                </p>
-              )}
               <h3 className="event__name">{ceremony.name}</h3>
-
-              {ceremony.shubhMiti && (
-                <p
-                  style={{
-                    fontFamily: 'var(--font-heading)',
-                    fontSize: '0.85rem',
-                    letterSpacing: '1.5px',
-                    color: 'var(--maroon-deep)',
-                    fontWeight: 600,
-                    margin: '0.25rem 0 0.5rem',
-                  }}
-                >
-                  {ceremony.shubhMiti}
-                </p>
-              )}
-
               {ceremony.quote && <p className="event__quote">{ceremony.quote}</p>}
-              <p className="event__date">{ceremony.displayDate} ({ceremony.weekday})</p>
+              <p className="event__date">{ceremony.displayDate}</p>
               <p className="event__time">{ceremony.time}</p>
             </header>
 
@@ -101,4 +56,3 @@ export const EventSection: React.FC = () => {
     </section>
   );
 };
-

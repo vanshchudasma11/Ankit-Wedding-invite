@@ -6,7 +6,6 @@ import { InvitationCard } from './components/InvitationCard';
 import { ScratchCard } from './components/ScratchCard';
 import { Countdown } from './components/Countdown';
 import { EventSection } from './components/EventSection';
-import { CelebrationSection } from './components/CelebrationSection';
 import { VenueSection } from './components/VenueSection';
 import { PostcardThankYou } from './components/PostcardThankYou';
 
@@ -50,7 +49,7 @@ export const App: React.FC = () => {
       {/* 1. Preloader */}
       <Preloader isDone={isPreloaderDone} />
 
-      {/* 2. Opening Hero with Royal Palace Gate Entrance */}
+      {/* 2. Opening Hero with Wax Seal and Gate Animation */}
       <OpeningGateHero
         onOpen={() => setHasOpened(true)}
         onReady={() => setIsPreloaderDone(true)}
@@ -59,29 +58,25 @@ export const App: React.FC = () => {
       {/* 3. Floating Music Control */}
       <MusicControl shouldPlay={hasOpened} visible={hasOpened} />
 
-      {/* 4. Traditional Wedding Invitation & Ganesha Blessings */}
+      {/* 4. Invitation Card */}
       <InvitationCard />
 
       {/* 5. Scratch Date Reveal */}
       <ScratchCard />
 
-      {/* 6. Live Wedding Countdown */}
+      {/* 6. Live Countdown */}
       <Countdown />
 
-      {/* 7. Auspicious Programmes / Wedding Ceremonies */}
+      {/* 7. Wedding Ceremonies */}
       <EventSection />
 
-      {/* 8. Wedding Celebration & Baraat Information */}
-      <CelebrationSection />
-
-      {/* 9. Celebration Venue & Google Maps */}
+      {/* 8. Celebration Venue */}
       <VenueSection />
 
-      {/* 10. Thank You Postcard & Royal Footer */}
+      {/* 9. Thank You Postcard */}
       <PostcardThankYou />
     </div>
   );
 };
 
 export default App;
-
