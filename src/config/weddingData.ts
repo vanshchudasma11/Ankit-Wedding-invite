@@ -127,7 +127,7 @@ export const weddingData: WeddingConfig = {
       venueName: "\"KABIR FARM\"",
       venueAddress: "Departure from Somnath Mandir to Kabir Farm",
       quote: "The Grand Arrival of Groom...❣",
-      image: "/assets/ceremonies/jan_aagman.png",
+      image: "/assets/ceremonies/baraat.jpg",
       mapUrl: KABIR_FARM_MAP_LINK
     },
     {
