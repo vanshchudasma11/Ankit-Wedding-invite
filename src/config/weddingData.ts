@@ -146,9 +146,9 @@ export const weddingData: WeddingConfig = {
       mapUrl: KABIR_FARM_MAP_LINK
     },
     {
-      id: "tika-ceremony-dinner",
-      name: "Tika Ceremony and Dinner / Reception",
-      badge: "🍽 Tika Ceremony & Dinner Reception 🍽",
+      id: "tika-ceremony-lunch",
+      name: "Tika Ceremony and Lunch",
+      badge: "🍽 Tika Ceremony & Lunch 🍽",
       date: "26 Jan 2027",
       displayDate: "26 JANUARY 2027",
       time: "Tuesday",
@@ -160,8 +160,8 @@ export const weddingData: WeddingConfig = {
     },
     {
       id: "vadhu-aagaman",
-      name: "Bride's Arrival (Vadhu Aagaman)",
-      badge: "🌸 Vadhu Aagaman 🌸",
+      name: "Bride's Arrival",
+      badge: "🌸 Bride's Arrival 🌸",
       date: "27 Jan 2027",
       displayDate: "27 JANUARY 2027",
       time: "Wednesday",
