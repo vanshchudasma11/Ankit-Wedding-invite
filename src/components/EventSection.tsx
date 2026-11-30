@@ -14,6 +14,11 @@ export const EventSection: React.FC = () => {
               {ceremony.quote && <p className="event__quote">{ceremony.quote}</p>}
               <p className="event__date">{ceremony.displayDate}</p>
               <p className="event__time">{ceremony.time}</p>
+              {ceremony.dressCode && (
+                <p className="event__dress-code">
+                  <span className="dress-code-badge">Dress Code: {ceremony.dressCode}</span>
+                </p>
+              )}
             </header>
 
             <div className="event__image-wrap">

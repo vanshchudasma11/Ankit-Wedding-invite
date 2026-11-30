@@ -8,6 +8,7 @@ export interface Ceremony {
   venueName: string;
   venueAddress: string;
   quote: string;
+  dressCode?: string;
   image: string;
   mapUrl?: string;
 }
@@ -103,6 +104,20 @@ export const weddingData: WeddingConfig = {
       venueAddress: "",
       quote: "A little tradition, a lot of love...❣",
       image: "/assets/ceremonies/mandap_ropan.png"
+    },
+    {
+      id: "haldi",
+      name: "The Golden Beginning - Haldi",
+      badge: "The Golden Beginning - Haldi 💛",
+      date: "25 Jan 2027",
+      displayDate: "25 JANUARY 2027",
+      time: "12:30 PM",
+      venueName: "\"KABIR FARM\"",
+      venueAddress: "Somnath Mandir Road, Near Vishala Bridge, Vasna, Ahmedabad.",
+      quote: "Haldi Vibes & Happy Hearts....❣",
+      dressCode: "Shades of Pink & Purple",
+      image: "/assets/ceremonies/haldi.png",
+      mapUrl: KABIR_FARM_MAP_LINK
     },
     {
       id: "sangeet-sandhya",
